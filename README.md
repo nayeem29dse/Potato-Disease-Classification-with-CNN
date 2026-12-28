@@ -44,7 +44,7 @@ Images are loaded with `ImageDataGenerator.flow_from_directory`:
 - Resized to **64 x 64** pixels.
 - Pixel values rescaled to the 0-1 range (`rescale = 1/255`).
 - Batch size of **32**, labels one-hot encoded (`class_mode = 'categorical'`).
-- Data augmentation: shear (0.2), zoom (0.2) and horizontal flip, to reduce overfitting
+- Data augmentation: shear (0.2), zoom (0.2) and horizontal flip, to reduce overfitting.
 
 ### 2. Model architecture
 A small sequential CNN:
